@@ -1,7 +1,20 @@
+* {
+    padding: 0px;
+    margin: 0px;
+}
+
+:root {
+    font-family: "Alice",serif;
+    font-size: 16px;
+    color: #573A37;
+    line-height: 150%;
+}
+
 body {
     background-image: url(./assets/bg-image.jpg);
     background-size: cover;
 }
+
 #page {
     box-sizing: border-box;
     padding: 24px;
@@ -16,6 +29,37 @@ img {
     border-radius: 16px;
     width: 752px;
     height: 400px;
+
     
 }
+
+h1 {
+    line-height: 140%;
+    font-size: 40px;
+    padding-bottom: 4px;
+    
+}
+
+h2{
+    font-size: 24px;
+    padding-bottom:10px;
+}
+
+h1 , h2 {
+    color: #291B1A;
+}
+
+main {
+    padding: 24px;
+}
+
+#About , #Ingredientes {
+    padding-bottom: 24px;
+}
+
+ul {
+    padding-left: 27px;
+}
+
+
 
